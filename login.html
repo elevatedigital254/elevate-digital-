@@ -1,16 +1,11 @@
-<!DOCTYPE html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Client Login - Elevate Digital</title>
-<style>body{font-family:sans-serif;background:#0f172a;color:white;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0}.box{background:#1e293b;padding:24px;border-radius:16px;width:90%;max-width:380px}input{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:0}button{width:100%;padding:12px;background:#22c55e;border:0;border-radius:8px;font-weight:bold}a{color:#22c55e}</style></head>
-<body><div class="box"><h2>Client Login</h2>
-<p style="color:#94a3b8;font-size:14px">Login with the account given to you by Elevate Digital.</p>
-<input id="email" type="email" placeholder="Email">
-<input id="password" type="password" placeholder="Password">
-<button id="loginBtn">Login</button>
-<p id="msg"></p><p><a href="index.html">Back to site</a> | <a href="https://wa.me/254113153545">Request Account</a></p></div>
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Client Login - Elevate Digital</title>
+<style>body{margin:0;font-family:sans-serif;background:#05070f;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:16px} .box{background:#0f1626;border:1px solid #222;border-radius:16px;padding:24px;width:100%;max-width:380px;text-align:center} input{width:100%;padding:13px;border-radius:10px;border:1px solid #333;background:#0a0f1e;color:#fff;margin:8px 0;box-sizing:border-box} button{width:100%;background:#fbbf24;color:#000;padding:13px;border:0;border-radius:10px;font-weight:900;cursor:pointer;margin-top:10px} a{color:#fbbf24}</style></head>
+<body><div class="box"><div style="font-size:32px">ED ↗</div><h2>ELEVATE <span style="color:#fbbf24">DIGITAL</span></h2><p style="color:#94a3b8">Client Portal - Real Login</p>
+<input id="email" placeholder="Email"><input id="pass" type="password" placeholder="Password"><button onclick="login()">Login →</button><p id="err" style="color:#f87171"></p><p><a href="index.html">← Back to Website</a></p><p style="font-size:12px;color:#94a3b8">WhatsApp: 0113 153 545 if you forgot password</p></div>
 <script type="module">
-import { auth } from "./firebase-config.js";
-import { signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-const msg=document.getElementById('msg');
-loginBtn.onclick=async()=>{try{await signInWithEmailAndPassword(auth,email.value,password.value); window.location.href="dashboard.html";}catch(e){msg.textContent="Login failed. Check email/password or contact admin.";}};
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,signInWithEmailAndPassword} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const firebaseConfig={apiKey:"AIzaSyDbBy_XV9GI1oPEfSgOdDILJXemUJzP0GA",authDomain:"elevate-digital-b83f8.firebaseapp.com",projectId:"elevate-digital-b83f8",storageBucket:"elevate-digital-b83f8.firebasestorage.app",messagingSenderId:"1030292890914",appId:"1:1030292890914:web:d8714939dbc391fcdbb17b"};
+const app=initializeApp(firebaseConfig);const auth=getAuth(app);
+window.login=async()=>{try{await signInWithEmailAndPassword(auth,email.value,pass.value);location.href="dashboard.html"}catch(e){document.getElementById("err").innerText=e.message}}
 </script></body></html>
