@@ -1,16 +1,68 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dashboard - Elevate Digital</title>
-<style>body{font-family:sans-serif;background:#0f172a;color:white;margin:0;padding:20px}.card{background:#1e293b;padding:20px;border-radius:16px;margin:12px 0}button{padding:12px 18px;background:#ef4444;border:0;border-radius:8px;color:white;font-weight:bold}.green{background:#22c55e}h1{margin:0}</style></head>
-<body>
-<h1>Welcome back 👋</h1><p id="userEmail">Loading...</p>
-<div class="card"><h3>📁 My Projects</h3><p>Your website project is in progress. We will update you here.</p><button class="green" onclick="alert('Our team will contact you on WhatsApp')">View Project</button></div>
-<div class="card"><h3>💳 My Payments</h3><p>Deposit: Paid ✅ | Balance: Contact us for details</p><button class="green" onclick="window.open('https://wa.me/254113153545','_blank')">Pay Balance on WhatsApp</button></div>
-<div class="card"><h3>💬 Support</h3><p>Need help? Talk to us anytime.</p></div>
-<button id="logoutBtn">Logout</button>
-<script type="module">
-import { auth } from "./firebase-config.js";
-import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-onAuthStateChanged(auth,(user)=>{ if(!user){ window.location.href="login.html"; } else { document.getElementById('userEmail').textContent = "Logged in as: " + user.email; }});
-logoutBtn.onclick=async()=>{ await signOut(auth); window.location.href="login.html"; };
-</script></body></html>
+<title>Client Portal - Elevate Digital</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:sans-serif;background:#05070f;color:#fff;display:flex;min-height:100vh}
+a{color:#fff;text-decoration:none}.gold{color:#fbbf24}
+.sidebar{width:250px;background:#0a0f1e;border-right:1px solid #222;padding:18px 0;flex-shrink:0;display:none}
+.sidebar .logo{text-align:center;padding:0 14px 14px}.logo b{font-size:20px}.logo span{color:#fbbf24}.logo small{color:#fbbf24;font-size:11px}
+.menu a{display:flex;gap:10px;padding:12px 18px;font-size:14px;border-left:3px solid transparent}.menu a.active{background:linear-gradient(90deg,#fbbf24,#7a5a00);color:#000;font-weight:bold;border-left-color:#fff}
+.help{margin:18px 14px;background:#0f1626;border:1px solid #222;border-radius:12px;padding:14px;text-align:center}.help .btn{display:block;background:#fbbf24;color:#000;padding:10px;border-radius:10px;font-weight:bold;margin-top:10px}
+.main{flex:1;padding:0;min-width:0}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#0a0f1e;border-bottom:1px solid #222;position:sticky;top:0;z-index:10}
+.topbar b{font-size:16px}.user{display:flex;gap:10px;align-items:center}.avatar{background:#fbbf24;color:#000;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900}
+.content{padding:16px}
+.hero{background:#111;border:1px solid #333;border-radius:14px;padding:20px;overflow:hidden}.hero h1{font-size:28px;margin:0;line-height:1.2}.hero h1 span{color:#fbbf24}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.stat{padding:16px;border-radius:12px;display:flex;gap:12px;align-items:center}.stat b{font-size:22px;display:block}.stat small{opacity:.9}
+.blue{background:#1d4ed8}.green{background:#059669}.orange{background:#f59e0b;color:#000}.purple{background:#6d28d9}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+.card{background:#0f1626;border:1px solid #222;border-radius:14px;padding:16px}.card h3{margin:0 0 12px;display:flex;justify-content:space-between}
+.proj{display:flex;gap:12px;align-items:center;margin-bottom:14px}.proj img{width:80px;height:60px;object-fit:cover;border-radius:8px}
+.bar{height:8px;background:#222;border-radius:20px;overflow:hidden;flex:1}.bar div{height:100%;background:#fbbf24}
+.badge{font-size:11px;padding:4px 10px;border-radius:20px;font-weight:bold}.inprog{background:#14532d;color:#4ade80}.done{background:#1d4ed8;color:#fff}.paid{background:#14532d;color:#4ade80}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #222}
+.btn{background:#fbbf24;color:#000;padding:8px 14px;border-radius:10px;font-weight:bold;border:0;cursor:pointer}
+.btn-o{border:1px solid #fbbf24;padding:7px 12px;border-radius:10px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions a{background:#1e293b;padding:14px;border-radius:12px;text-align:center;font-size:13px}
+@media(min-width:900px){.sidebar{display:block}.stats{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:36px}}
+@media(max-width:899px){.topbar .hide{display:none}}
+</style></head><body>
+<div class="sidebar">
+<div class="logo"><div style="font-size:28px">ED ↗</div><b>ELEVATE <span>DIGITAL</span></b><br><small>Elevate Your Brand. Amplify Your Impact.</small></div>
+<div class="menu"><a href="#" class="active">🏠 Dashboard</a><a href="#projects">💼 My Projects</a><a href="#progress">📈 Project Progress</a><a href="#invoices">🧾 My Invoices</a><a href="#payments">💳 Payment History</a><a href="#files">⬇️ Download Files</a><a href="#profile">👤 My Profile</a><a href="#messages">💬 Messages</a></div>
+<div class="help"><b>🎧 Need Help?</b><p style="font-size:13px;color:#cbd5e1">Chat with us on WhatsApp</p><a class="btn" href="https://wa.me/254113153545">💬 Open WhatsApp</a></div>
+<p style="text-align:center;font-size:12px;color:#94a3b8">Thank you for choosing<br>Elevate Digital! 💛</p>
+</div>
+<div class="main">
+<div class="topbar"><b>☰ Client Portal</b><div class="user"><span>🔔<sup style="color:red">2</sup></span><span class="avatar">EK</span><span class="hide">Evans Kiplangat ▾</span></div></div>
+<div class="content">
+<div class="hero"><h1>Welcome back,<br><span>Evans Kiplangat!</span></h1><p>Here's an overview of your account.</p></div>
+<div class="stats">
+<div class="stat blue"><span style="font-size:28px">💼</span><div><b>2</b><small>Active Projects</small><br><small>View Projects →</small></div></div>
+<div class="stat green"><span style="font-size:28px">🧾</span><div><b>1</b><small>Outstanding Invoice</small><br><small>View Invoices →</small></div></div>
+<div class="stat orange"><span style="font-size:28px">💳</span><div><b>KSh 25,000</b><small>Total Paid</small><br><small>View History →</small></div></div>
+<div class="stat purple"><span style="font-size:28px">⬇️</span><div><b>5</b><small>Files Available</small><br><small>Download Files →</small></div></div>
+</div>
+<div class="grid">
+<div class="card" id="projects"><h3>💼 My Projects <a href="#" class="gold" style="font-size:13px">View All →</a></h3>
+<div class="proj"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300&q=80"><div style="flex:1"><b>Business Website Design</b> <span class="badge inprog" style="float:right">In Progress</span><br><small style="color:#94a3b8">Website development for your business</small><div style="display:flex;gap:8px;align-items:center;margin-top:8px"><div class="bar"><div style="width:70%"></div></div><b>70%</b></div></div></div>
+<div class="proj"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&q=80"><div style="flex:1"><b>Brand Identity Design</b> <span class="badge done" style="float:right">Completed</span><br><small style="color:#94a3b8">Logo and brand materials</small><div style="display:flex;gap:8px;align-items:center;margin-top:8px"><div class="bar"><div style="width:100%"></div></div><b>100%</b></div></div></div>
+</div>
+<div class="card"><h3>🕒 Recent Activity <a href="#" class="gold" style="font-size:13px">View All →</a></h3>
+<p>📅 Nov 27, 2026 - 10:24 AM<br><b>Project update: Website design is 70% complete.</b></p>
+<p>✅ Nov 25, 2026 - 03:15 PM<br><b>Invoice #INV-2026-001 paid successfully.</b></p>
+<p>📁 Nov 20, 2026 - 11:30 AM<br><b>New project created: Brand Identity Design.</b></p>
+</div>
+<div class="card" id="invoices"><h3>🧾 Invoices <a href="#" class="gold" style="font-size:13px">View All →</a></h3>
+<div class="row"><div><b>INV-2026-001</b><br><small>Nov 25, 2026</small></div><span class="badge paid">Paid</span><a class="btn-o" href="https://wa.me/254113153545?text=I%20want%20my%20invoice%20INV-2026-001">⬇ Download</a></div>
+</div>
+<div class="card"><h3>⚡ Quick Actions</h3><div class="actions">
+<a href="https://wa.me/254113153545">💬<br>Contact Us<br>on WhatsApp</a>
+<a href="https://wa.me/254113153545?text=I%20want%20more%20work">📁<br>Request<br>More Work</a>
+<a href="https://wa.me/254113153545?text=I%20want%20to%20update%20my%20profile">👤<br>Update<br>Profile</a>
+<a href="https://wa.me/254113153545?text=I%20need%20support">🎧<br>Get<br>Support</a>
+</div></div>
+</div>
+<p style="text-align:center;color:#94a3b8;font-size:13px;margin-top:16px"><a href="index.html">← Back to Main Website</a> | WhatsApp: 0113 153 545</p>
+</div></div></body></html>
