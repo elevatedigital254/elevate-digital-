@@ -1,161 +1,131 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Elevate Digital</title>
+<title>Elevate Digital - Elevate Your Brand</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:sans-serif;background:#000;color:#fff;line-height:1.6;padding-bottom:70px}
+*{box-sizing:border-box}body{margin:0;font-family:sans-serif;background:#05070f;color:#fff;line-height:1.6;padding-bottom:70px}
 a{color:#fff;text-decoration:none}.gold{color:#fbbf24}
-nav{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;position:sticky;top:0;background:#000;z-index:50;border-bottom:1px solid #fbbf24}
-.logo{font-weight:900;font-size:16px;white-space:nowrap}.logo span{color:#fbbf24}
-.links{display:none;gap:10px;font-size:13px}.links a{padding:6px 8px;border-radius:20px}
-.btn{background:#fbbf24;color:#000;padding:11px 18px;border-radius:20px;font-weight:bold;border:0;display:inline-block}.btn2{border:1px solid #fbbf24;padding:10px 14px;border-radius:20px;display:inline-block}
-.hamb{font-size:24px;background:none;border:0;color:#fff}
-.mobile{display:none;padding:10px 18px;background:#0a0f1e}.mobile a{display:block;padding:12px 0;border-bottom:1px solid #1e293b}
-.hero{padding:22px 18px 12px;background:linear-gradient(180deg,#0a0f1e,#000)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;position:sticky;top:0;background:#05070f;z-index:50;border-bottom:1px solid #222}
+.logo{font-weight:900;font-size:20px;line-height:1;white-space:nowrap}.logo span{color:#fbbf24}
+.links{display:none;gap:12px;font-size:14px}.links a{padding:6px 10px;border-radius:20px}.links a:hover{background:#fbbf24;color:#000}
+.btn{background:#fbbf24;color:#000;padding:11px 18px;border-radius:20px;font-weight:bold;border:0;cursor:pointer;display:inline-block}.btn2{border:1px solid #fbbf24;padding:10px 16px;border-radius:20px;display:inline-block}
+.hamb{font-size:24px;background:none;border:0;color:#fff;cursor:pointer}
+.mobile{display:none;padding:10px 18px;background:#0a0f1e;border-bottom:1px solid #222}.mobile a{display:block;padding:12px 0;border-bottom:1px solid #1e293b;font-size:15px}
+.hero{padding:22px 18px 12px;background:linear-gradient(180deg,#0a0f1e,#05070f)}
 .hero h1{font-size:32px;line-height:1.15;margin:12px 0}.pill{border:1px solid #fbbf24;padding:6px 12px;border-radius:20px;font-size:12px;display:inline-block}
-.heroimg{margin:14px 0 8px;border-radius:16px;overflow:hidden}.heroimg img{width:100%;display:block;height:230px;object-fit:cover;object-position:top}
-.bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 18px}.bar div{background:#0a0f1e;border:1px solid #222;padding:13px;border-radius:12px;font-size:13px}
-section{padding:26px 18px;max-width:900px;margin:auto}h2{color:#fbbf24;font-size:25px;text-align:center}
-.grid{display:grid;grid-template-columns:1fr;gap:12px}.card{background:#0a0f1e;border:1px solid #222;padding:18px;border-radius:14px}
+.heroimg{margin:14px 0 8px;border-radius:16px;overflow:hidden;border:1px solid #333}.heroimg img{width:100%;display:block;height:230px;object-fit:cover;object-position:top}
+.bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 18px}.bar div{background:#0f1626;border:1px solid #222;padding:13px;border-radius:12px;font-size:13px}
+section{padding:26px 18px;max-width:900px;margin:auto}h2{color:#fbbf24;font-size:25px;margin:5px 0;text-align:center}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}.card{background:#0f1626;border:1px solid #222;padding:18px;border-radius:14px;width:100%}
 .price{background:#fff;color:#111;padding:20px;border-radius:14px;margin:12px 0;text-align:center}.big{font-size:30px;font-weight:900}
-input,select,textarea{width:100%;padding:13px;margin:7px 0;border-radius:10px;border:1px solid #ccc;background:#fff;color:#111}
-.chk{display:block;background:#fff;color:#111;padding:10px 12px;border-radius:10px;margin:5px 0;font-size:14px}.chk input{width:auto;margin:0 8px 0 0}
-.grp{color:#fbbf24;font-weight:bold;font-size:14px;margin:14px 0 4px}
+input,select,textarea{width:100%;padding:13px;margin:7px 0;border-radius:10px;border:1px solid #ccc;font-family:sans-serif;background:#fff;color:#111}
 .float{position:fixed;bottom:16px;right:16px;background:#25D366;color:#fff;padding:10px 14px;border-radius:50px;font-weight:bold;z-index:60;font-size:13px}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;align-items:flex-start;justify-content:center;padding:12px;overflow:auto}.modal.open{display:flex}.box{background:#0a0f1e;color:#fff;padding:22px;border-radius:16px;width:100%;max-width:520px;border:1px solid #fbbf24}
-.dashrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dashrow div{background:#fff;color:#111;padding:14px;border-radius:12px;text-align:center}
-.tab{padding:10px;border-radius:10px;background:#1e293b;margin:6px 0}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:100;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.box{background:#fff;color:#111;padding:22px;border-radius:16px;width:100%;max-width:400px}
 footer{text-align:center;padding:25px;color:#94a3b8;font-size:13px}
-@media(min-width:768px){.links{display:flex}.hamb{display:none}.hero h1{font-size:52px}.grid{grid-template-columns:1fr 1fr 1fr}.bar{grid-template-columns:repeat(4,1fr)}.heroimg img{height:360px}}
-@media(max-width:767px){nav .btn{padding:9px 12px;font-size:13px}.nav-login{display:none}.logo{font-size:14px}}
+details.service-box{border:1px solid #ddd;border-radius:10px;margin:7px 0;background:#fff;overflow:hidden}
+details.service-box summary{padding:13px;cursor:pointer;font-weight:bold;list-style:none;display:flex;justify-content:space-between;color:#111}
+details.service-box summary::-webkit-details-marker{display:none}
+details.service-box summary:after{content:'▼';font-size:12px;color:#111}
+details.service-box[open] summary:after{content:'▲'}
+.service-items{padding:0 12px 12px 12px;color:#111}
+.service-items label{display:flex;gap:8px;align-items:center;background:#fff;color:#111;padding:9px 0;border-bottom:1px solid #eee;font-weight:normal;margin:0}
+.service-items label input{width:auto;margin:0}
+@media(min-width:768px){.links{display:flex}.hamb{display:none}.hero h1{font-size:52px}.grid{grid-template-columns:1fr 1fr 1fr}.bar{grid-template-columns:repeat(4,1fr)}.heroimg img{height:360px}section{padding:38px 20px}}
+@media(max-width:767px){nav .btn{padding:9px 12px;font-size:13px;white-space:nowrap}.nav-login{display:none}.logo{font-size:15px}}
 </style></head><body>
 <nav><div class="logo">ED ↗ <span>ELEVATE DIGITAL</span></div>
-<div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
-<div><button class="btn2 nav-login" onclick="openLogin()" style="background:none;color:#fff">👤 Client Login</button> <a class="btn" href="https://wa.me/254113153545?text=Hi%20Elevate%20Digital!">Get Started →</a></div>
+<div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#portfolio">Portfolio</a><a href="#blog">Blog</a><a href="#contact">Contact</a></div>
+<div><button class="btn2 nav-login" onclick="openLogin()" style="background:none;color:#fff;cursor:pointer">👤 Client Login</button> <a class="btn" href="https://wa.me/254113153545?text=Hi%20Elevate%20Digital!%20I%20want%20to%20get%20started">Get Started →</a></div>
 <button class="hamb" onclick="let m=document.getElementById('m');m.style.display=m.style.display=='block'?'none':'block'">☰</button></nav>
-<div class="mobile" id="m"><a href="#home" onclick="hideM()">Home</a><a href="#about" onclick="hideM()">About Us</a><a href="#services" onclick="hideM()">Our Services</a><a href="#packages" onclick="hideM()">Packages & Pricing</a><a href="#portfolio" onclick="hideM()">Portfolio</a><a href="#contact" onclick="hideM()">Contact Us</a><a href="#" onclick="hideM();openLogin();return false">👤 Client Login</a><a href="#" onclick="hideM();openAdmin();return false">🔐 Admin Login</a></div>
+<div class="mobile" id="m"><a href="#home" onclick="hideM()">Home</a><a href="#about" onclick="hideM()">About</a><a href="#services" onclick="hideM()">Services</a><a href="#packages" onclick="hideM()">Packages</a><a href="#portfolio" onclick="hideM()">Portfolio</a><a href="#blog" onclick="hideM()">Blog</a><a href="#contact" onclick="hideM()">Contact</a><a href="#" onclick="hideM();openLogin();return false">👤 Client Login - Existing Clients Only</a></div>
+
 <section id="home" class="hero"><span class="pill">🚀 Your Digital Growth Partner</span>
 <h1>Elevate Your Brand.<br><span class="gold">Amplify Your Impact.</span></h1>
-<p style="color:#cbd5e1">Creative digital solutions that help businesses build visibility, strengthen brands and connect with customers.</p>
-<a class="btn" href="https://wa.me/254113153545?text=Hi%20Elevate%20Digital!">Get Started Today →</a> <a class="btn2" href="#services">Explore Services</a>
-<div class="heroimg"><img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=900&q=80"></div></section>
+<p style="color:#cbd5e1;margin:8px 0">Creative digital solutions that help businesses build visibility, strengthen their brands and connect with customers.</p>
+<a class="btn" href="https://wa.me/254113153545?text=Hi%20Elevate%20Digital!%20I%20want%20to%20get%20started">Get Started Today →</a> <a class="btn2" href="#services">Explore Services</a>
+<div class="heroimg"><img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=900&q=80" alt="African Business Professional"></div></section>
+
 <div class="bar"><div>🏆 <b>Professional Service</b><br>Quality work, on time</div><div>💬 <b>Fast Response</b><br>Reply on WhatsApp same day</div><div>🇰🇪 <b>Kenya Based</b><br>Serving businesses countrywide</div><div>💰 <b>Transparent Pricing</b><br>No hidden fees</div></div>
-<section id="about"><h2>About Us</h2><p style="text-align:center">Elevate Digital is a Kenyan digital agency helping small businesses go online, look professional and get customers from Google & WhatsApp.</p><p style="text-align:center">✅ Creative<br>✅ Professional & Reliable<br>✅ Tailored To Your Goals<br>✅ Transparent Pricing<br>✅ On-Time Delivery</p></section>
+
+<section id="about"><h2>About Us</h2><p style="text-align:center">Elevate Digital is a Kenyan digital agency helping small businesses go online, look professional and get customers from Google & WhatsApp.</p><p style="text-align:center">✅ Creative & Innovative<br>✅ Professional & Reliable<br>✅ Tailored To Your Goals<br>✅ Transparent Pricing<br>✅ On-Time Delivery</p></section>
+
 <section id="services"><h2>Our Services</h2><p style="text-align:center;color:#cbd5e1">End-to-end digital solutions under one roof.</p>
 <div class="grid">
-<div class="card">🌐 <b>Website & Digital Solutions</b><p>Business Website, E-commerce, Portfolio, Landing Page, Redesign, Maintenance.</p></div>
-<div class="card">🎨 <b>Branding & Graphic Design</b><p>Logo, Brand Identity, Business Cards, Company Profile, Posters, Banners.</p></div>
-<div class="card">📣 <b>Digital Marketing</b><p>Social Media Management, Facebook & Instagram Ads, Google Ads, SEO, Lead Gen.</p></div>
-<div class="card">🎬 <b>Content Creation</b><p>Social Content, Video Editing, Reels & TikTok, Promo Videos, Copywriting.</p></div>
-<div class="card">📈 <b>Business Growth</b><p>Personal Branding, Consulting, Digital Audit, Online Setup, Audience Growth.</p></div>
-<div class="card">✨ <b>Custom Solutions</b><p>Not sure? We advise you. Multiple services, custom build.</p></div></div></section>
-<section id="packages"><h2>Packages & Pricing</h2>
-<div class="price"><h3>STARTER</h3><div class="big">KSh 5,999</div><p>1-Page Website • WhatsApp Button • Google Map • 3 Days</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20STARTER%205999">Get Started</a></div>
-<div class="price" style="border:3px solid #fbbf24;background:#fef3c7"><h3>⭐ GROWTH - Most Popular</h3><div class="big">KSh 12,999</div><p>Up to 5 Pages • Online Shop • Logo + 5 Posters • Google Business</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20GROWTH%2012999">Choose Plan</a></div>
-<div class="price"><h3>AUTHORITY</h3><div class="big">KSh 24,999</div><p>Full Store + M-Pesa • SEO • 1 Month Free Support</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20AUTHORITY%2024999">Get Started</a></div>
+<div class="card">📣 <b>Digital Marketing</b><p>Grow audience & increase sales.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20Digital%20Marketing">Enquire →</a></div>
+<div class="card">🎨 <b>Graphic Design & Branding</b><p>Logo, posters, brand identity.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20Branding">Enquire →</a></div>
+<div class="card">🎬 <b>Content Creation</b><p>Posts, videos that convert.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20Content%20Creation">Enquire →</a></div>
+<div class="card">🌐 <b>Web & Digital Solutions</b><p>Modern websites & shops.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20a%20Website">Enquire →</a></div>
+<div class="card">👥 <b>Audience Growth</b><p>Turn followers into customers.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20Audience%20Growth">Enquire →</a></div>
+<div class="card">💡 <b>Business Consulting</b><p>Smart strategy for growth.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20Business%20Consulting">Enquire →</a></div></div></section>
+
+<section id="packages"><h2>Our Packages</h2>
+<div class="price"><h3>STARTER - Digital Presence</h3><div class="big">KSh 5,999</div><p>1-Page Website • WhatsApp Button • Google Map • Delivery: 3 Days</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20STARTER%20KSh%205999">Get Started</a></div>
+<div class="price" style="border:3px solid #fbbf24;background:#fef3c7"><h3>⭐ GROWTH - Most Popular</h3><div class="big">KSh 12,999</div><p>Up to 5 Pages • Online Shop / Booking • Logo + 5 Posters • Google Business Setup</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20GROWTH%20KSh%2012999">Choose Plan</a></div>
+<div class="price"><h3>AUTHORITY - Complete Growth</h3><div class="big">KSh 24,999</div><p>Full Store + M-Pesa • SEO • 1 Month Free Support</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20AUTHORITY%20KSh%2024999">Get Started</a></div>
 <p style="text-align:center;font-size:13px">Pay 50% to start, 50% when done. M-Pesa Accepted.</p></section>
-<section id="portfolio"><h2>Portfolio</h2><p style="text-align:center">We are building our portfolio with real Kenyan businesses.</p>
-<div class="card" style="text-align:center"><b>💈 Your Business Here?</b><p>Get a website like this one.</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20portfolio">Start Your Project →</a></div></section>
+
+<section id="portfolio"><h2>Portfolio</h2><p style="text-align:center">We are building our portfolio with real Kenyan businesses. Your project could be featured here next.</p>
+<div class="card" style="text-align:center"><b>💈 Your Business Here?</b><p>Get a website like this one and we will showcase your results.</p><a class="btn" href="https://wa.me/254113153545?text=I%20want%20to%20be%20in%20your%20portfolio">Start Your Project →</a></div></section>
+
+<section id="blog"><h2>Blog</h2>
+<div class="card"><b>3 Ways a Website Helps Your Business Get More Customers</b><p>1. Customers find you on Google. 2. You look professional. 3. People order on WhatsApp anytime.</p><a class="gold" href="https://wa.me/254113153545?text=I%20read%20your%20blog">Get a Website →</a></div>
+<div class="card" style="margin-top:12px"><b>Why Every Shop Needs WhatsApp Ordering in 2026</b><p>Customers want to order fast without calling. We set this up for you.</p><a class="gold" href="https://wa.me/254113153545?text=I%20want%20WhatsApp%20Ordering">Set It Up →</a></div></section>
+
 <section id="contact" style="padding:18px"><h2>Contact Us - Get a Free Quote</h2>
-<div style="background:#0a0f1e;border:1px solid #fbbf24;border-radius:16px;padding:18px">
-<form onsubmit="let n=document.getElementById('n').value;let ph=document.getElementById('ph').value;let bn=document.getElementById('bn').value;let em=document.getElementById('em').value;let bd=document.getElementById('bd').value;let m=document.getElementById('msg').value;let s=[];document.querySelectorAll('input[name=svc]:checked').forEach(c=>s.push(c.value));if(s.length==0)s=['Not Sure - I Need Advice'];let txt='Hi Elevate Digital! NEW ENQUIRY%0A%0AName: '+encodeURIComponent(n)+'%0APhone: '+encodeURIComponent(ph)+'%0ABusiness: '+encodeURIComponent(bn)+'%0AEmail: '+encodeURIComponent(em)+'%0AServices: '+encodeURIComponent(s.join(', '))+'%0ABudget: '+encodeURIComponent(bd)+'%0AProject: '+encodeURIComponent(m);window.open('https://wa.me/254113153545?text='+txt);return false;">
-<label style="color:#fbbf24;font-weight:bold">Full Name</label><input id="n" placeholder="e.g. Evans Kiplaa" required>
-<label style="color:#fbbf24;font-weight:bold">Phone Number</label><input id="ph" placeholder="e.g. 0113 153 545" required>
-<label style="color:#fbbf24;font-weight:bold">Business Name</label><input id="bn" placeholder="e.g. Kiplaa Salon">
-<label style="color:#fbbf24;font-weight:bold">Email Address</label><input id="em" type="email" placeholder="you@email.com">
-<label style="color:#fbbf24;font-weight:bold">Service Needed - Tick many 👇</label>
-<div class="grp">🌐 Website & Digital Solutions</div>
-<label class="chk"><input type="checkbox" name="svc" value="Business Website">Business Website</label>
-<label class="chk"><input type="checkbox" name="svc" value="E-commerce / Online Shop">E-commerce / Online Shop</label>
-<label class="chk"><input type="checkbox" name="svc" value="Personal Portfolio Website">Personal Portfolio Website</label>
-<label class="chk"><input type="checkbox" name="svc" value="Company Website">Company Website</label>
-<label class="chk"><input type="checkbox" name="svc" value="Landing Page Design">Landing Page Design</label>
-<label class="chk"><input type="checkbox" name="svc" value="Website Redesign">Website Redesign</label>
-<label class="chk"><input type="checkbox" name="svc" value="Website Maintenance">Website Maintenance</label>
-<div class="grp">🎨 Branding & Graphic Design</div>
-<label class="chk"><input type="checkbox" name="svc" value="Logo Design">Logo Design</label>
-<label class="chk"><input type="checkbox" name="svc" value="Complete Brand Identity">Complete Brand Identity</label>
-<label class="chk"><input type="checkbox" name="svc" value="Business Cards">Business Cards</label>
-<label class="chk"><input type="checkbox" name="svc" value="Company Profile Design">Company Profile Design</label>
-<label class="chk"><input type="checkbox" name="svc" value="Posters & Flyers">Posters & Flyers</label>
-<label class="chk"><input type="checkbox" name="svc" value="Marketing Banners">Marketing Banners</label>
-<label class="chk"><input type="checkbox" name="svc" value="Social Media Graphics">Social Media Graphics</label>
-<div class="grp">📣 Digital Marketing</div>
-<label class="chk"><input type="checkbox" name="svc" value="Social Media Management">Social Media Management</label>
-<label class="chk"><input type="checkbox" name="svc" value="Facebook & Instagram Marketing">Facebook & Instagram Marketing</label>
-<label class="chk"><input type="checkbox" name="svc" value="Google Ads">Google Ads</label>
-<label class="chk"><input type="checkbox" name="svc" value="SEO">SEO</label>
-<label class="chk"><input type="checkbox" name="svc" value="Digital Marketing Strategy">Digital Marketing Strategy</label>
-<label class="chk"><input type="checkbox" name="svc" value="Lead Generation">Lead Generation</label>
-<div class="grp">🎬 Content Creation</div>
-<label class="chk"><input type="checkbox" name="svc" value="Social Media Content">Social Media Content</label>
-<label class="chk"><input type="checkbox" name="svc" value="Video Editing">Video Editing</label>
-<label class="chk"><input type="checkbox" name="svc" value="Reels & TikTok Videos">Reels & TikTok Videos</label>
-<label class="chk"><input type="checkbox" name="svc" value="Promotional Videos">Promotional Videos</label>
-<label class="chk"><input type="checkbox" name="svc" value="Copywriting">Copywriting</label>
-<label class="chk"><input type="checkbox" name="svc" value="Content Strategy">Content Strategy</label>
-<div class="grp">📈 Business Growth</div>
-<label class="chk"><input type="checkbox" name="svc" value="Personal Branding">Personal Branding</label>
-<label class="chk"><input type="checkbox" name="svc" value="Business Consulting">Business Consulting</label>
-<label class="chk"><input type="checkbox" name="svc" value="Digital Presence Audit">Digital Presence Audit</label>
-<label class="chk"><input type="checkbox" name="svc" value="Online Business Setup">Online Business Setup</label>
-<label class="chk"><input type="checkbox" name="svc" value="Audience Growth Strategy">Audience Growth Strategy</label>
-<div class="grp">✨ Other</div>
-<label class="chk"><input type="checkbox" name="svc" value="Custom Digital Solution">Custom Digital Solution</label>
-<label class="chk"><input type="checkbox" name="svc" value="Multiple Services">Multiple Services</label>
-<label class="chk"><input type="checkbox" name="svc" value="Not Sure - I Need Advice">Not Sure — I Need Advice</label>
-<label style="color:#fbbf24;font-weight:bold;margin-top:14px;display:block">Budget Range</label><select id="bd"><option>Under KSh 5,999</option><option>KSh 5,999 - STARTER</option><option>KSh 12,999 - GROWTH</option><option>KSh 24,999 - AUTHORITY</option><option>Above KSh 25,000</option><option>Not Sure - Advise Me</option></select>
-<label style="color:#fbbf24;font-weight:bold;display:block">Project Description</label><textarea id="msg" placeholder="Tell us about your business..." rows="4"></textarea>
-<button class="btn" style="width:100%">Send Enquiry via WhatsApp →</button>
-<p style="text-align:center;font-size:12px;color:#cbd5e1">No payment. No registration. Just enquiry.</p></form>
-<p style="text-align:center;line-height:1.8"><b>📞 <a href="tel:+254113153545" style="color:#fbbf24">Call: 0113 153 545</a></b><br>💬 <a href="https://wa.me/254113153545" style="color:#25D366;font-weight:bold">WhatsApp: 0113 153 545</a><br><span style="color:#cbd5e1">Kenya - We Work Countrywide<br>Mon - Sat, 8am - 8pm</span></p></div></section>
+<div style="background:#0f1626;border:1px solid #fbbf24;border-radius:16px;padding:18px">
+<form onsubmit="let n=document.getElementById('n').value;let m=document.getElementById('msg').value;let s=[];document.querySelectorAll('input[name=svc]:checked').forEach(c=>s.push(c.value));let txt='Hi Elevate Digital!%0A%0AName: '+encodeURIComponent(n)+'%0AServices: '+encodeURIComponent(s.join(', '))+'%0AMessage: '+encodeURIComponent(m);window.open('https://wa.me/254113153545?text='+txt);return false;">
+<label style="color:#fbbf24;font-weight:bold;font-size:14px">Your Name</label><input id="n" placeholder="e.g. Evans" required>
+<label style="color:#fbbf24;font-weight:bold;font-size:14px">Service Needed - Tick many, tap to open</label>
+<details class="service-box"><summary>🌐 Website & Digital Solutions</summary><div class="service-items">
+<label><input type="checkbox" name="svc" value="Business Website"> Business Website</label>
+<label><input type="checkbox" name="svc" value="E-commerce Website / Online Shop"> E-commerce Website / Online Shop</label>
+<label><input type="checkbox" name="svc" value="Company Portfolio"> Company Portfolio</label>
+<label><input type="checkbox" name="svc" value="Website Redesign"> Website Redesign</label>
+<label><input type="checkbox" name="svc" value="Landing Page"> Landing Page</label>
+<label><input type="checkbox" name="svc" value="Business Email Setup"> Business Email Setup</label>
+<label><input type="checkbox" name="svc" value="Domain + Hosting"> Domain + Hosting</label>
+</div></details>
+<details class="service-box"><summary>🎨 Branding & Graphic Design</summary><div class="service-items">
+<label><input type="checkbox" name="svc" value="Logo Design"> Logo Design</label>
+<label><input type="checkbox" name="svc" value="Full Brand Identity"> Full Brand Identity</label>
+<label><input type="checkbox" name="svc" value="Business Card"> Business Card</label>
+<label><input type="checkbox" name="svc" value="Flyer / Poster Design"> Flyer / Poster Design</label>
+<label><input type="checkbox" name="svc" value="Banner Design"> Banner Design</label>
+<label><input type="checkbox" name="svc" value="Social Media Kit"> Social Media Kit</label>
+</div></details>
+<details class="service-box"><summary>📢 Digital Marketing</summary><div class="service-items">
+<label><input type="checkbox" name="svc" value="Facebook / Instagram Ads"> Facebook / Instagram Ads</label>
+<label><input type="checkbox" name="svc" value="Google Ads"> Google Ads</label>
+<label><input type="checkbox" name="svc" value="Social Media Management"> Social Media Management</label>
+<label><input type="checkbox" name="svc" value="TikTok Marketing"> TikTok Marketing</label>
+<label><input type="checkbox" name="svc" value="WhatsApp Marketing"> WhatsApp Marketing</label>
+<label><input type="checkbox" name="svc" value="SEO (Google Ranking)"> SEO (Google Ranking)</label>
+</div></details>
+<details class="service-box"><summary>🎬 Content Creation</summary><div class="service-items">
+<label><input type="checkbox" name="svc" value="Professional Video / Reels"> Professional Video / Reels</label>
+<label><input type="checkbox" name="svc" value="Product Photography"> Product Photography</label>
+<label><input type="checkbox" name="svc" value="AI Ad Video"> AI Ad Video</label>
+<label><input type="checkbox" name="svc" value="AI Voice / AI Ad"> AI Voice / AI Ad</label>
+</div></details>
+<details class="service-box"><summary>💰 Packages</summary><div class="service-items">
+<label><input type="checkbox" name="svc" value="STARTER - KSh 5,999"> STARTER - KSh 5,999 - 1-Page Website</label>
+<label><input type="checkbox" name="svc" value="GROWTH - KSh 12,999"> GROWTH - KSh 12,999 - Most Popular</label>
+<label><input type="checkbox" name="svc" value="AUTHORITY - KSh 24,999"> AUTHORITY - KSh 24,999 - Complete Growth</label>
+</div></details>
+<label style="color:#fbbf24;font-weight:bold;font-size:14px">Your Message</label><textarea id="msg" placeholder="Tell us about your business..." rows="3"></textarea>
+<button class="btn" style="width:100%">Send Enquiry on WhatsApp →</button></form>
+<p style="text-align:center;margin:12px 0 0;line-height:1.8"><b>📞 <a href="tel:+254113153545" style="color:#fbbf24">Call: 0113 153 545</a></b><br>💬 <a href="https://wa.me/254113153545" style="color:#25D366;font-weight:bold">WhatsApp: 0113 153 545</a><br><span style="color:#cbd5e1">Location: Kenya - We Work Countrywide<br>Mon - Sat, 8am - 8pm</span></p></div></section>
+
 <div class="modal" id="loginModal"><div class="box">
-<h3>👤 Client Login</h3><p style="font-size:14px">Existing clients only. <b>No public registration.</b> Login created manually by Elevate Digital.</p>
-<label style="color:#fbbf24">Username / Email</label><input id="cu" placeholder="Login given by Elevate Digital">
-<label style="color:#fbbf24">Password</label><input id="cp" type="password" placeholder="Password given by Elevate Digital">
-<button class="btn" style="width:100%" onclick="openClient()">Login to My Portal →</button>
-<p style="font-size:13px;text-align:center">No login? <a href="https://wa.me/254113153545" style="color:#fbbf24">Get Started on WhatsApp →</a></p>
+<h3 style="margin:0">👤 Client Login</h3><p style="font-size:14px">For existing clients only. <b>No public registration.</b> Logins are given by Elevate Digital <b>after</b> you Get Started.</p>
+<form onsubmit="alert('This account is not activated yet. Please WhatsApp us on 0113 153 545 to get your login after you Get Started.');return false;">
+<label>Username / Email</label><input placeholder="Login given by Elevate Digital" required>
+<label>Password</label><input type="password" placeholder="Password given by Elevate Digital" required>
+<button class="btn" style="width:100%">Login</button></form>
+<p style="font-size:13px;text-align:center">No login yet? <a href="https://wa.me/254113153545?text=Hi!%20I%20want%20to%20get%20started%20and%20get%20a%20client%20login" style="color:#000;font-weight:bold">Get Started on WhatsApp →</a></p>
 <button onclick="closeLogin()" style="width:100%;padding:10px;border:0;background:#eee;border-radius:10px">Close</button></div></div>
-<div class="modal" id="clientModal"><div class="box">
-<h3>👋 Welcome, <span id="cname">Client</span></h3><p style="color:#cbd5e1;font-size:13px">Client Portal - You only see your info.</p>
-<div class="dashrow"><div><b>1</b><br>Active Project</div><div><b>60%</b><br>Progress</div></div>
-<div class="tab" onclick="alert('My Projects: Your Website - 60% done.')">📁 My Projects</div>
-<div class="tab" onclick="alert('Progress: Design 100% | Website 60% | Launch 0%')">📊 Project Progress - 60%</div>
-<div class="tab" onclick="alert('Invoices: INV-001 - KSh 12,999 - Paid 50%. Balance 6,499')">🧾 My Invoices</div>
-<div class="tab" onclick="alert('Payment History: M-Pesa KSh 6,500 Confirmed')">💰 Payment History</div>
-<div class="tab" onclick="alert('Files will appear here after delivery.')">📥 Download Files</div>
-<div class="tab" onclick="alert('To update profile, WhatsApp us 0113 153 545')">👤 My Profile</div>
-<a class="btn" style="width:100%;text-align:center" href="https://wa.me/254113153545">Ask on WhatsApp →</a>
-<button onclick="closeClient()" style="width:100%;padding:10px;background:#eee;border:0;border-radius:10px;margin-top:10px">Logout</button></div></div>
-<div class="modal" id="adminLoginModal"><div class="box">
-<h3>🔐 Admin Login</h3><p>Admin-only. No public access.</p>
-<label style="color:#fbbf24">Admin Username</label><input id="au" placeholder="Admin only">
-<label style="color:#fbbf24">Admin Password</label><input id="ap" type="password" placeholder="••••••••">
-<button class="btn" style="width:100%" onclick="openAdminDash()">Login to Admin →</button>
-<button onclick="closeAdmin()" style="width:100%;padding:10px;background:#eee;border:0;border-radius:10px;margin-top:10px">Close</button></div></div>
-<div class="modal" id="adminModal"><div class="box">
-<h3>🛠️ Admin Dashboard</h3><p style="color:#cbd5e1;font-size:13px">Elevate Digital - Admin Only</p>
-<div class="dashrow"><div><b>12</b><br>Enquiries</div><div><b>5</b><br>Clients</div><div><b>3</b><br>Active Projects</div><div><b>KSh 38,997</b><br>Revenue</div></div>
-<div class="tab" onclick="alert('Overview: 12 enquiries, 3 projects in progress')">📊 Overview</div>
-<div class="tab" onclick="alert('Clients: Evans - 60% | Mary - 30%')">👥 Clients</div>
-<div class="tab" onclick="alert('Projects: Website x3, Logo x2')">📁 Projects</div>
-<div class="tab" onclick="alert('Services: Manage services list')">🛠️ Services</div>
-<div class="tab" onclick="alert('Packages: STARTER 5,999 | GROWTH 12,999 | AUTHORITY 24,999')">💰 Packages & Pricing</div>
-<div class="tab" onclick="alert('Invoices: INV-001 Paid 50% | INV-002 Pending')">🧾 Invoices & Payments</div>
-<div class="tab" onclick="alert('Portfolio: Add finished projects here')">🖼️ Portfolio</div>
-<div class="tab" onclick="alert('Settings: Phone 0113 153 545 | Slogan: Elevate Your Brand. Amplify Your Impact.')">⚙️ Website Settings</div>
-<button onclick="closeAdminDash()" style="width:100%;padding:10px;background:#eee;border:0;border-radius:10px;margin-top:10px">Logout</button></div></div>
+
 <a class="float" href="https://wa.me/254113153545">💬 WhatsApp</a>
-<footer>© 2026 Elevate Digital. Made in Kenya 🇰🇪<br>Elevate Your Brand. Amplify Your Impact.<br><a href="https://wa.me/254113153545" style="color:#94a3b8">WhatsApp: 0113 153 545</a> | <a href="#" onclick="openAdmin();return false" style="color:#94a3b8">Admin</a></footer>
-<script>
-function openLogin(){document.getElementById('loginModal').classList.add('open')}
-function closeLogin(){document.getElementById('loginModal').classList.remove('open')}
-function openClient(){let n=document.getElementById('cu').value||'Client';document.getElementById('cname').innerText=n;closeLogin();document.getElementById('clientModal').classList.add('open')}
-function closeClient(){document.getElementById('clientModal').classList.remove('open')}
-function openAdmin(){document.getElementById('adminLoginModal').classList.add('open')}
-function closeAdmin(){document.getElementById('adminLoginModal').classList.remove('open')}
-function openAdminDash(){closeAdmin();document.getElementById('adminModal').classList.add('open')}
-function closeAdminDash(){document.getElementById('adminModal').classList.remove('open')}
-function hideM(){document.getElementById('m').style.display='none'}
-</script>
-<div style="text-align:center;padding:20px"><a href="login.html" style="background:#22c55e;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Client Login</a></div></body></html>
+<footer>© 2026 Elevate Digital. Made in Kenya 🇰🇪<br><a href="https://wa.me/254113153545" style="color:#94a3b8">WhatsApp: 0113 153 545</a></footer>
+<script>function openLogin(){document.getElementById('loginModal').classList.add('open')}function closeLogin(){document.getElementById('loginModal').classList.remove('open')}function hideM(){document.getElementById('m').style.display='none'}</script>
+</body></html>
