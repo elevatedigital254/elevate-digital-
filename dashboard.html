@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard - Elevate Digital</title>
+<style>body{font-family:sans-serif;background:#0f172a;color:white;margin:0;padding:20px}.card{background:#1e293b;padding:20px;border-radius:16px;margin:12px 0}button{padding:12px 18px;background:#ef4444;border:0;border-radius:8px;color:white;font-weight:bold}.green{background:#22c55e}h1{margin:0}</style></head>
+<body>
+<h1>Welcome back 👋</h1><p id="userEmail">Loading...</p>
+<div class="card"><h3>📁 My Projects</h3><p>Your website project is in progress. We will update you here.</p><button class="green" onclick="alert('Our team will contact you on WhatsApp')">View Project</button></div>
+<div class="card"><h3>💳 My Payments</h3><p>Deposit: Paid ✅ | Balance: Contact us for details</p><button class="green" onclick="window.open('https://wa.me/254700000000','_blank')">Pay Balance on WhatsApp</button></div>
+<div class="card"><h3>💬 Support</h3><p>Need help? Talk to us anytime.</p></div>
+<button id="logoutBtn">Logout</button>
+<script type="module">
+import { auth } from "./firebase-config.js";
+import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+onAuthStateChanged(auth,(user)=>{ if(!user){ window.location.href="login.html"; } else { document.getElementById('userEmail').textContent = "Logged in as: " + user.email; }});
+logoutBtn.onclick=async()=>{ await signOut(auth); window.location.href="login.html"; };
+</script></body></html>

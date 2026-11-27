@@ -12,6 +12,6 @@
 import { auth } from "./firebase-config.js";
 import { signInWithEmailAndPassword, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 const msg=document.getElementById('msg');
-loginBtn.onclick=async()=>{try{await signInWithEmailAndPassword(auth,email.value,password.value);msg.textContent="Logged in! Welcome ✅";}catch(e){msg.textContent=e.message;}};
-signupBtn.onclick=async()=>{try{await createUserWithEmailAndPassword(auth,email.value,password.value);msg.textContent="Account created! Now login ✅";}catch(e){msg.textContent=e.message;}};
+loginBtn.onclick=async()=>{try{await signInWithEmailAndPassword(auth,email.value,password.value); window.location.href="dashboard.html";}catch(e){msg.textContent=e.message;}};
+signupBtn.onclick=async()=>{try{await createUserWithEmailAndPassword(auth,email.value,password.value);msg.textContent="Account created! Now click Login ✅";}catch(e){msg.textContent=e.message;}};
 </script></body></html>
